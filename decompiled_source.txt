@@ -1,0 +1,57 @@
+============================================================
+DECOMPILED_SOURCE.TXT
+Flutter APK Reverse-Engineered Code / Report
+============================================================
+
+IMPORTANT
+This file contains recoverable/reconstructed information from the
+compiled APK. It is NOT the original Dart source code.
+Flutter release/AOT applications compile Dart code into native
+libapp.so binaries, so exact original .dart files generally cannot
+be reconstructed automatically.
+
+------------------------------------------------------------
+1. APK FILE INVENTORY
+------------------------------------------------------------
+
+------------------------------------------------------------
+2. ANDROID MANIFEST / PACKAGE INFORMATION
+------------------------------------------------------------
+AndroidManifest.xml not found.
+
+------------------------------------------------------------
+3. FLUTTER STRUCTURE
+------------------------------------------------------------
+No flutter_assets directory detected.
+
+------------------------------------------------------------
+4. NATIVE LIBAPP / AOT CODE
+------------------------------------------------------------
+No native .so libraries found.
+
+------------------------------------------------------------
+5. DEX / ANDROID BYTECODE INFORMATION
+------------------------------------------------------------
+No DEX files found.
+
+------------------------------------------------------------
+6. RECOVERABLE SOURCE / TEXT RESOURCES
+------------------------------------------------------------
+
+------------------------------------------------------------
+7. SHA-256 HASHES
+------------------------------------------------------------
+
+------------------------------------------------------------
+8. HOW TO GET DEEPER DECOMPILATION
+------------------------------------------------------------
+Recommended tools:
+  - JADX: Android DEX -> Java-like source
+  - apktool: APK resources/manifest/smali reconstruction
+  - Ghidra: native libapp.so reverse engineering
+  - strings/readelf/objdump: native binary inspection
+
+For this Flutter AOT APK, JADX/apktool can reconstruct the Android
+wrapper and resources, while libapp.so requires native analysis.
+The resulting Dart-like logic will be an approximation rather than
+the exact original Dart project.
